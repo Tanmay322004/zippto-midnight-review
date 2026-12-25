@@ -4,6 +4,10 @@
 
 [Interactive dashboard](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/) · [Decision report](docs/Zippto_Report.pdf) · [CFO memo](docs/Zippto_CFO_Memo.pdf) · [12 answers with SQL](outputs/answers.md) · [Walkthrough](WALKTHROUGH.md)
 
+[Notebook folder and Colab links](notebooks/) · [Read the 12 SQL answers](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/notebooks/index.html) · [Read the margin and experiment notebook](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/notebooks/margin.html)
+
+Both notebooks include saved results and run with the public summary data. With the original inputs, the first also executes the 12 SQL queries and compares each result with the summary calculation.
+
 ## Decision by city
 
 | City | Observed night CM/order | Paid orders/shift* | Break-even orders/shift* | Proposed action |

@@ -1,0 +1,652 @@
+{
+  "events": [
+    {
+      "status": "CANCELLED",
+      "is_test": false,
+      "rows_in": 8762,
+      "events": 8661,
+      "utc_rows": 2634.0
+    },
+    {
+      "status": "CANCELLED",
+      "is_test": true,
+      "rows_in": 31,
+      "events": 30,
+      "utc_rows": 10.0
+    },
+    {
+      "status": "DELIVERED",
+      "is_test": false,
+      "rows_in": 320442,
+      "events": 316981,
+      "utc_rows": 96340.0
+    },
+    {
+      "status": "DELIVERED",
+      "is_test": true,
+      "rows_in": 886,
+      "events": 870,
+      "utc_rows": 244.0
+    },
+    {
+      "status": "REFUNDED",
+      "is_test": false,
+      "rows_in": 10128,
+      "events": 10005,
+      "utc_rows": 2996.0
+    }
+  ],
+  "orders": [
+    {
+      "city": "Bengaluru",
+      "band": "Day",
+      "orders": 48679,
+      "gmv": 27962302.45,
+      "refunds": 511351.8,
+      "discounts": 569550.8,
+      "fees": 730185.0,
+      "riders": 1694742.0,
+      "packaging": 340753.0,
+      "on_time": 32350.0
+    },
+    {
+      "city": "Bengaluru",
+      "band": "Night",
+      "orders": 10070,
+      "gmv": 4806626.25,
+      "refunds": 133805.16,
+      "discounts": 108174.99,
+      "fees": 118275.0,
+      "riders": 584060.0,
+      "packaging": 70490.0,
+      "on_time": 8082.0
+    },
+    {
+      "city": "Gurugram",
+      "band": "Day",
+      "orders": 25770,
+      "gmv": 14882048.36,
+      "refunds": 266830.85,
+      "discounts": 306093.25,
+      "fees": 386550.0,
+      "riders": 897068.0,
+      "packaging": 180390.0,
+      "on_time": 17061.0
+    },
+    {
+      "city": "Gurugram",
+      "band": "Night",
+      "orders": 5239,
+      "gmv": 2469618.56,
+      "refunds": 67463.41,
+      "discounts": 57209.25,
+      "fees": 59625.0,
+      "riders": 303862.0,
+      "packaging": 36673.0,
+      "on_time": 4187.0
+    },
+    {
+      "city": "Hyderabad",
+      "band": "Day",
+      "orders": 25581,
+      "gmv": 14712791.02,
+      "refunds": 258966.2,
+      "discounts": 301868.26,
+      "fees": 383715.0,
+      "riders": 890202.0,
+      "packaging": 179067.0,
+      "on_time": 17091.0
+    },
+    {
+      "city": "Hyderabad",
+      "band": "Night",
+      "orders": 5061,
+      "gmv": 2420228.8,
+      "refunds": 58201.1,
+      "discounts": 56052.32,
+      "fees": 60150.0,
+      "riders": 293538.0,
+      "packaging": 35427.0,
+      "on_time": 4053.0
+    },
+    {
+      "city": "Mumbai",
+      "band": "Day",
+      "orders": 44353,
+      "gmv": 25506509.35,
+      "refunds": 466633.9,
+      "discounts": 515594.51,
+      "fees": 665295.0,
+      "riders": 1544258.0,
+      "packaging": 310471.0,
+      "on_time": 29634.0
+    },
+    {
+      "city": "Mumbai",
+      "band": "Night",
+      "orders": 8973,
+      "gmv": 4243680.65,
+      "refunds": 119528.61,
+      "discounts": 96642.38,
+      "fees": 101675.0,
+      "riders": 520434.0,
+      "packaging": 62811.0,
+      "on_time": 7244.0
+    }
+  ],
+  "calendar": [
+    {
+      "city": "Bengaluru",
+      "shifts": 224,
+      "empty_shifts": 0.0,
+      "fixed": 515200.0
+    },
+    {
+      "city": "Gurugram",
+      "shifts": 224,
+      "empty_shifts": 0.0,
+      "fixed": 515200.0
+    },
+    {
+      "city": "Hyderabad",
+      "shifts": 224,
+      "empty_shifts": 0.0,
+      "fixed": 515200.0
+    },
+    {
+      "city": "Mumbai",
+      "shifts": 224,
+      "empty_shifts": 0.0,
+      "fixed": 515200.0
+    }
+  ],
+  "costs": {
+    "take_rate": 0.22,
+    "pack": 7.0,
+    "fixed": 2300.0
+  },
+  "cities": [
+    {
+      "city": "Bengaluru",
+      "arm": "control",
+      "assigned": 7119,
+      "orders": 4731.0,
+      "buyers": 1541.0,
+      "repeats": 1279.0,
+      "variable_cm": 292520.9698,
+      "sd_variable_cm": 98.8216883771539
+    },
+    {
+      "city": "Bengaluru",
+      "arm": "free_delivery",
+      "assigned": 7255,
+      "orders": 5339.0,
+      "buyers": 1548.0,
+      "repeats": 1376.0,
+      "variable_cm": 204863.3074,
+      "sd_variable_cm": 75.0335915992199
+    },
+    {
+      "city": "Gurugram",
+      "arm": "control",
+      "assigned": 3798,
+      "orders": 2385.0,
+      "buyers": 780.0,
+      "repeats": 653.0,
+      "variable_cm": 145672.1082,
+      "sd_variable_cm": 97.4481052331283
+    },
+    {
+      "city": "Gurugram",
+      "arm": "free_delivery",
+      "assigned": 3729,
+      "orders": 2854.0,
+      "buyers": 803.0,
+      "repeats": 706.0,
+      "variable_cm": 104147.94,
+      "sd_variable_cm": 76.5385195172481
+    },
+    {
+      "city": "Hyderabad",
+      "arm": "control",
+      "assigned": 3731,
+      "orders": 2406.0,
+      "buyers": 787.0,
+      "repeats": 645.0,
+      "variable_cm": 152246.062,
+      "sd_variable_cm": 100.5509200707239
+    },
+    {
+      "city": "Hyderabad",
+      "arm": "free_delivery",
+      "assigned": 3727,
+      "orders": 2655.0,
+      "buyers": 773.0,
+      "repeats": 676.0,
+      "variable_cm": 99057.7636,
+      "sd_variable_cm": 74.0876215706994
+    },
+    {
+      "city": "Mumbai",
+      "arm": "control",
+      "assigned": 6254,
+      "orders": 4067.0,
+      "buyers": 1318.0,
+      "repeats": 1108.0,
+      "variable_cm": 251878.8502,
+      "sd_variable_cm": 98.3523426771351
+    },
+    {
+      "city": "Mumbai",
+      "arm": "free_delivery",
+      "assigned": 6387,
+      "orders": 4906.0,
+      "buyers": 1418.0,
+      "repeats": 1244.0,
+      "variable_cm": 178899.5692,
+      "sd_variable_cm": 74.5452242175832
+    }
+  ],
+  "moments": [
+    {
+      "metric": "orders",
+      "arm": "control",
+      "users": 20902,
+      "sy": 13589.0,
+      "sx": 20902.0,
+      "syy": 53257.0,
+      "sxx": 20902.0,
+      "sxy": 13589.0
+    },
+    {
+      "metric": "orders",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 15754.0,
+      "sx": 21098.0,
+      "syy": 68132.0,
+      "sxx": 21098.0,
+      "sxy": 15754.0
+    },
+    {
+      "metric": "conversion_pct",
+      "arm": "control",
+      "users": 20902,
+      "sy": 442600.0,
+      "sx": 20902.0,
+      "syy": 44260000.0,
+      "sxx": 20902.0,
+      "sxy": 442600.0
+    },
+    {
+      "metric": "conversion_pct",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 454200.0,
+      "sx": 21098.0,
+      "syy": 45420000.0,
+      "sxx": 21098.0,
+      "sxy": 454200.0
+    },
+    {
+      "metric": "frequency",
+      "arm": "control",
+      "users": 20902,
+      "sy": 13589.0,
+      "sx": 4426.0,
+      "syy": 53257.0,
+      "sxx": 4426.0,
+      "sxy": 13589.0
+    },
+    {
+      "metric": "frequency",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 15754.0,
+      "sx": 4542.0,
+      "syy": 68132.0,
+      "sxx": 4542.0,
+      "sxy": 15754.0
+    },
+    {
+      "metric": "aov",
+      "arm": "control",
+      "users": 20902,
+      "sy": 6448561.050000005,
+      "sx": 13589.0,
+      "syy": 12678052595.896923,
+      "sxx": 53257.0,
+      "sxy": 25268076.640000015
+    },
+    {
+      "metric": "aov",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 7491593.210000015,
+      "sx": 15754.0,
+      "syy": 16267543383.407509,
+      "sxx": 68132.0,
+      "sxy": 32441823.479999986
+    },
+    {
+      "metric": "variable_cm",
+      "arm": "control",
+      "users": 20902,
+      "sy": 842317.9902000017,
+      "sx": 20902.0,
+      "syy": 237731662.37765446,
+      "sxx": 20902.0,
+      "sxy": 842317.9902000017
+    },
+    {
+      "metric": "variable_cm",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 586968.5801999995,
+      "sx": 21098.0,
+      "syy": 134955707.07993376,
+      "sxx": 21098.0,
+      "sxy": 586968.5801999995
+    },
+    {
+      "metric": "cm_per_order",
+      "arm": "control",
+      "users": 20902,
+      "sy": -112991.48461831313,
+      "sx": 13589.0,
+      "syy": 64114503.84574257,
+      "sxx": 53257.0,
+      "sxy": -434692.8778429344
+    },
+    {
+      "metric": "cm_per_order",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": -518521.94498168776,
+      "sx": 15754.0,
+      "syy": 152656774.14745903,
+      "sxx": 68132.0,
+      "sxy": -2255871.7897719736
+    },
+    {
+      "metric": "pre_orders",
+      "arm": "control",
+      "users": 20902,
+      "sy": 71362.0,
+      "sx": 20902.0,
+      "syy": 440474.0,
+      "sxx": 20902.0,
+      "sxy": 71362.0
+    },
+    {
+      "metric": "pre_orders",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 71893.0,
+      "sx": 21098.0,
+      "syy": 437971.0,
+      "sxx": 21098.0,
+      "sxy": 71893.0
+    },
+    {
+      "metric": "tenure",
+      "arm": "control",
+      "users": 20902,
+      "sy": 5362801.0,
+      "sx": 20902.0,
+      "syy": 1656205409.0,
+      "sxx": 20902.0,
+      "sxy": 5362801.0
+    },
+    {
+      "metric": "tenure",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 5350815.0,
+      "sx": 21098.0,
+      "syy": 1637264501.0,
+      "sxx": 21098.0,
+      "sxy": 5350815.0
+    },
+    {
+      "metric": "day_orders",
+      "arm": "control",
+      "users": 20902,
+      "sy": 71512.0,
+      "sx": 20902.0,
+      "syy": 435318.0,
+      "sxx": 20902.0,
+      "sxy": 71512.0
+    },
+    {
+      "metric": "day_orders",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 72871.0,
+      "sx": 21098.0,
+      "syy": 455411.0,
+      "sxx": 21098.0,
+      "sxy": 72871.0
+    },
+    {
+      "metric": "early",
+      "arm": "control",
+      "users": 20902,
+      "sy": 1654.0,
+      "sx": 20902.0,
+      "syy": 1421.5,
+      "sxx": 20902.0,
+      "sxy": 1654.0
+    },
+    {
+      "metric": "early",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 2202.0,
+      "sx": 21098.0,
+      "syy": 2141.5,
+      "sxx": 21098.0,
+      "sxy": 2202.0
+    },
+    {
+      "metric": "late",
+      "arm": "control",
+      "users": 20902,
+      "sy": 1736.0,
+      "sx": 20902.0,
+      "syy": 1505.5,
+      "sxx": 20902.0,
+      "sxy": 1736.0
+    },
+    {
+      "metric": "late",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 1816.5,
+      "sx": 21098.0,
+      "syy": 1615.75,
+      "sxx": 21098.0,
+      "sxy": 1816.5
+    },
+    {
+      "metric": "decay",
+      "arm": "control",
+      "users": 20902,
+      "sy": 82.0,
+      "sx": 20902.0,
+      "syy": 1662.0,
+      "sxx": 20902.0,
+      "sxy": 82.0
+    },
+    {
+      "metric": "decay",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": -385.5,
+      "sx": 21098.0,
+      "syy": 2077.75,
+      "sxx": 21098.0,
+      "sxy": -385.5
+    },
+    {
+      "metric": "w1",
+      "arm": "control",
+      "users": 20902,
+      "sy": 1659.0,
+      "sx": 20902.0,
+      "syy": 2287.0,
+      "sxx": 20902.0,
+      "sxy": 1659.0
+    },
+    {
+      "metric": "w1",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 2287.0,
+      "sx": 21098.0,
+      "syy": 3397.0,
+      "sxx": 21098.0,
+      "sxy": 2287.0
+    },
+    {
+      "metric": "w2",
+      "arm": "control",
+      "users": 20902,
+      "sy": 1649.0,
+      "sx": 20902.0,
+      "syy": 2177.0,
+      "sxx": 20902.0,
+      "sxy": 1649.0
+    },
+    {
+      "metric": "w2",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 2117.0,
+      "sx": 21098.0,
+      "syy": 3083.0,
+      "sxx": 21098.0,
+      "sxy": 2117.0
+    },
+    {
+      "metric": "w3",
+      "arm": "control",
+      "users": 20902,
+      "sy": 1779.0,
+      "sx": 20902.0,
+      "syy": 2435.0,
+      "sxx": 20902.0,
+      "sxy": 1779.0
+    },
+    {
+      "metric": "w3",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 2012.0,
+      "sx": 21098.0,
+      "syy": 2914.0,
+      "sxx": 21098.0,
+      "sxy": 2012.0
+    },
+    {
+      "metric": "w4",
+      "arm": "control",
+      "users": 20902,
+      "sy": 1652.0,
+      "sx": 20902.0,
+      "syy": 2186.0,
+      "sxx": 20902.0,
+      "sxy": 1652.0
+    },
+    {
+      "metric": "w4",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 1908.0,
+      "sx": 21098.0,
+      "syy": 2656.0,
+      "sxx": 21098.0,
+      "sxy": 1908.0
+    },
+    {
+      "metric": "w5",
+      "arm": "control",
+      "users": 20902,
+      "sy": 1675.0,
+      "sx": 20902.0,
+      "syy": 2261.0,
+      "sxx": 20902.0,
+      "sxy": 1675.0
+    },
+    {
+      "metric": "w5",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 1863.0,
+      "sx": 21098.0,
+      "syy": 2615.0,
+      "sxx": 21098.0,
+      "sxy": 1863.0
+    },
+    {
+      "metric": "w6",
+      "arm": "control",
+      "users": 20902,
+      "sy": 1703.0,
+      "sx": 20902.0,
+      "syy": 2285.0,
+      "sxx": 20902.0,
+      "sxy": 1703.0
+    },
+    {
+      "metric": "w6",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 1934.0,
+      "sx": 21098.0,
+      "syy": 2708.0,
+      "sxx": 21098.0,
+      "sxy": 1934.0
+    },
+    {
+      "metric": "w7",
+      "arm": "control",
+      "users": 20902,
+      "sy": 1711.0,
+      "sx": 20902.0,
+      "syy": 2401.0,
+      "sxx": 20902.0,
+      "sxy": 1711.0
+    },
+    {
+      "metric": "w7",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 1856.0,
+      "sx": 21098.0,
+      "syy": 2632.0,
+      "sxx": 21098.0,
+      "sxy": 1856.0
+    },
+    {
+      "metric": "w8",
+      "arm": "control",
+      "users": 20902,
+      "sy": 1761.0,
+      "sx": 20902.0,
+      "syy": 2353.0,
+      "sxx": 20902.0,
+      "sxy": 1761.0
+    },
+    {
+      "metric": "w8",
+      "arm": "free_delivery",
+      "users": 21098,
+      "sy": 1777.0,
+      "sx": 21098.0,
+      "syy": 2491.0,
+      "sxx": 21098.0,
+      "sxy": 1777.0
+    }
+  ]
+}

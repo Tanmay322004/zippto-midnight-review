@@ -1,0 +1,8 @@
+-r requirements-analysis.txt
+matplotlib==3.10.8
+ipython==9.19.1
+ipykernel==7.4.0
+nbformat==5.11.1
+mistune==3.4.0
+Pygments==2.21.0
+jupyterlab>=4,<5

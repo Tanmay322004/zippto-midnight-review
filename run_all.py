@@ -7,6 +7,7 @@ from src.pipeline import build
 from src.experiment import experiment
 from src.dashboard import compile_app
 from src.report import reports
+from src.notebook_data import export_inputs
 
 def main():
     os.chdir(Path(__file__).resolve().parent)
@@ -20,6 +21,7 @@ def main():
     Path('docs').mkdir(exist_ok=True)
     db=build()
     experiment(db)
+    export_inputs(db)
     compile_app(db)
     reports()
     db.close()
