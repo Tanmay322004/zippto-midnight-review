@@ -10,5 +10,3 @@
 ## Submission checklist
 
 The new public repository was created on 25 December 2026. Confirm that date is after the brief unlock for your entry. The report is in the repository and also has a direct public PDF link above. The live dashboard uses a standalone HTML deployment. For Streamlit Community Cloud, select this repository, branch `main`, Python 3.12 and `streamlit_app.py`.
-
-Read [the walkthrough](WALKTHROUGH.md) and test the filters before presenting. Keep raw input files private and submit only public links. The project has not been entered in a competition portal. The optional publishing script in the archive is for a fresh copy only. Do not run it against the existing project.
