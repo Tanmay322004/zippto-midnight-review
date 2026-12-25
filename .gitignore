@@ -1,0 +1,14 @@
+# Inputs stay in the private working copy.
+data/raw/
+*.duckdb
+*.db
+*.log
+*.zip
+__pycache__/
+*.py[cod]
+.env*
+.venv/
+.streamlit/secrets.toml
+.DS_Store
+.idea/
+.vscode/

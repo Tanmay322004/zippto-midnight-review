@@ -1,0 +1,26 @@
+check,exceptions,sql
+normalized duplicate conflicts,0,"SELECT count(*)-count(distinct order_id)
+        FROM (SELECT DISTINCT * EXCLUDE(created_at,source_system,is_utc,raw_city,wall_time) FROM normalized)"
+bad source or time,0,"SELECT count(*) FROM normalized WHERE is_utc<>(source_system='legacy_pos')
+        OR ts IS NULL OR source_system NOT IN ('app','legacy_pos') OR city IS NULL"
+production foreign keys or city conflict,0,"SELECT count(*) FROM production e LEFT JOIN customers c USING(customer_id)
+        LEFT JOIN riders r USING(rider_id) LEFT JOIN assignments a USING(customer_id)
+        WHERE c.city IS DISTINCT FROM e.city OR r.city IS DISTINCT FROM e.city OR a.customer_id IS NULL"
+wrong dimension counts,0,"SELECT (SELECT count(*)-count(distinct store_id) FROM stores)
+        +(SELECT count(*)-count(distinct rider_id) FROM riders)+(SELECT count(*)-count(distinct hr) FROM rates)
+        +(SELECT count(*)-count(distinct customer_id) FROM customers)
+        +(SELECT count(*)-count(distinct customer_id) FROM assignments)
+        +(SELECT count(*) FROM customers FULL JOIN assignments USING(customer_id)
+          WHERE experiment_group IS NULL OR signup_date IS NULL OR assigned_at<>DATE '2026-09-28')"
+refund mismatch,0,"SELECT count(*) FROM production p LEFT JOIN delivered d
+        ON regexp_replace(p.order_id,'-R$','')=d.order_id WHERE status='REFUNDED'
+        AND (d.order_id IS NULL OR d.customer_id<>p.customer_id OR p.gmv>=0 OR d.refund>d.gmv
+        OR NOT ends_with(p.order_id,'-R') OR p.store_id<>d.store_id)"
+bad delivery or amount,0,"SELECT count(*) FROM delivered WHERE on_time IS NULL OR gmv<=0 OR
+         discount<0 OR discount>gmv OR gmv IS NULL OR delivery_fee IS NULL OR discount IS NULL
+         OR arm IS NULL OR (band='Night' AND (NOT night_enabled OR wk<1)) OR wk>8"
+missing costs or fee crossover,0,"SELECT count(*) FROM fact WHERE cm IS NULL OR
+        delivery_fee<>IF(band='Day',15,IF(arm='control',25,0))"
+missing or duplicated launches,0,SELECT abs((SELECT count(*) FROM launched)-count(DISTINCT order_id))+count(*)-count(DISTINCT order_id) FROM fact
+unreconciled fixed cost paise,0,SELECT round(abs((SELECT sum(fixed) FROM calendar)-sum(overhead))*100) FROM ledger
+prelaunch night transactions,0,SELECT count(*) FROM delivered WHERE wk<1 AND band='Night'

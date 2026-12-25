@@ -1,0 +1,5 @@
+arm,band,delivery_fee,orders
+control,Day,15,71512
+control,Night,25,13589
+free_delivery,Day,15,72871
+free_delivery,Night,0,15754

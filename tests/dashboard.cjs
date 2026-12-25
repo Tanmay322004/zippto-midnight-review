@@ -1,0 +1,20 @@
+// Run with Node. No downloads or browser globals are required.
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const html=fs.readFileSync(path.resolve(__dirname,'../docs/index.html'),'utf8');
+const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m=>m[1]).join('\n');
+const context=require('node:vm').createContext({});
+require('node:vm').runInContext(scripts,context);
+const {respond,slice}=context;
+assert.equal(slice().orders,173726);
+assert.equal(slice('All','Day').orders,144383);
+assert.equal(slice('All','Night').repeats,7687);
+assert.equal(slice('Mumbai','Night',2,'free_delivery','SMUM02').orders,161);
+assert.match(respond('Which city has the lowest night margin?').split('\n')[1],/Hyderabad.*52.14/);
+assert.match(respond('Free vs control night orders in Mumbai week 2'),/free delivery  647[\s\S]*control  481/);
+assert.match(respond('Compare day and night AOV'),/575.30[\s\S]*475.08/);
+assert.match(respond('Q12'),/0.746706/);
+assert.match(respond('what was the lift?'),/14.85%/);
+assert.match(respond('night orders week 9'),/weeks 1 through 8/);
+console.log('PASS  Dashboard aggregation, store lookup, chat scope and sort order');

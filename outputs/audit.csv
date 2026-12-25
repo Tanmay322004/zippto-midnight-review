@@ -1,0 +1,8 @@
+step,issue,rows_in,affected,rows_out,action
+1,Mixed timestamps,340249,102224,340249,Convert Z to Asia/Kolkata. App times are already IST.
+2,City aliases,340249,102359,340249,Use canonical store city. Cross-check customer and rider.
+3,Duplicate events,340249,3702,336547,"Retain one normalized record per event ID, preserving -R."
+4,Tests,336547,900,335647,Exclude is_test on unique events.
+5,Cancellations,335647,8661,326986,Exclude CANCELLED from the delivery stream.
+6,Refund lines,326986,10005,316981,Link -R to the sale. Keep positive refund amount on its original order.
+7,Launch filter,316981,143255,173726,Keep prelaunch for Q1 and baseline checks only.

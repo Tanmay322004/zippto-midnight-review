@@ -1,0 +1,39 @@
+id,question,answer,sql
+1,How many delivered orders are there after cleaning (all 16 weeks)?,delivered_orders=316981,SELECT count(*) AS delivered_orders FROM delivered;
+2,What is the net GMV (GMV minus refunds) by city since launch? Rank the cities.,"position=1, city=Bengaluru, net_gmv_inr=32123771.74 / position=2, city=Mumbai, net_gmv_inr=29164027.49 / position=3, city=Gurugram, net_gmv_inr=17017372.66 / position=4, city=Hyderabad, net_gmv_inr=16815852.52","SELECT rank() OVER(ORDER BY sum(net_gmv) DESC) AS position,city,
+       sum(net_gmv) AS net_gmv_inr
+FROM fact GROUP BY city ORDER BY position;"
+3,What share of orders since launch are night orders (%)?,night_pct=16.8904,"SELECT round(100.0*countif(band='Night')/count(*),4) AS night_pct
+FROM fact;"
+4,What is the average order value (GMV) of night orders and of day orders since launch?,"band=Night, aov_inr=475.08 / band=Day, aov_inr=575.3","SELECT band,round(avg(gmv),2) AS aov_inr
+FROM fact GROUP BY band ORDER BY band DESC;"
+5,What is the on-time % (delivered within the promised minutes) for night and for day orders since launch?,"band=Night, on_time_pct=80.3122 / band=Day, on_time_pct=66.584","SELECT band,round(100.0*avg(on_time),4) AS on_time_pct
+FROM fact GROUP BY band ORDER BY band DESC;"
+6,"What is the contribution margin per order for night and for day orders since launch (net revenue after discounts, minus rider cost, packaging and night store cost, including store-nights with no orders)?","band=Night, cm_per_order_inr=-21.52 / band=Day, cm_per_order_inr=97.17","SELECT band,round(sum(cm)/count(order_id),2) AS cm_per_order_inr
+FROM ledger GROUP BY band ORDER BY band DESC;"
+7,Which city has the most negative contribution margin per night order?,"city=Hyderabad, cm_per_order_inr=-52.14","SELECT city,round(sum(cm)/count(order_id),2) AS cm_per_order_inr
+FROM ledger WHERE band='Night'
+GROUP BY city ORDER BY sum(cm)/count(order_id) LIMIT 1;"
+8,"What is the night repeat rate: of customers with at least one night order since launch, what % placed 2 or more?","repeat_buyers=7687, buyers=8968, repeat_pct=85.7159","WITH buyers AS (
+  SELECT customer_id,count(*) AS n FROM fact
+  WHERE band='Night' GROUP BY customer_id
+)
+SELECT countif(n>=2) AS repeat_buyers,count(*) AS buyers,
+       round(100.0*countif(n>=2)/count(*),4) AS repeat_pct
+FROM buyers;"
+9,What is the refund rate (refunded GMV as % of GMV) for night and for day orders since launch?,"band=Night, refund_pct=2.7188 / band=Day, refund_pct=1.8104","SELECT band,round(100.0*sum(refund)/sum(gmv),4) AS refund_pct
+FROM fact GROUP BY band ORDER BY band DESC;"
+10,How many duplicate order rows did you remove?,duplicate_rows=3702,SELECT count(*)-count(DISTINCT order_id) AS duplicate_rows FROM raw;
+11,How many raw rows have timestamps stamped in UTC?,utc_rows=102224,SELECT count(*) AS utc_rows FROM raw WHERE is_utc;
+12,"Experiment: how many night orders per assigned user did the free-delivery group and the control group place since launch, and what is the % lift?","free_per_assigned=0.746706, control_per_assigned=0.650129, lift_pct=14.855","WITH users AS (
+ SELECT a.customer_id,a.experiment_group,count(f.order_id) AS n
+ FROM assignments a LEFT JOIN fact f
+ ON a.customer_id=f.customer_id AND f.band='Night'
+ GROUP BY 1,2
+), means AS (
+ SELECT avg(n) FILTER(experiment_group='free_delivery') AS treatment,
+        avg(n) FILTER(experiment_group='control') AS baseline FROM users
+)
+SELECT round(treatment,6) AS free_per_assigned,
+       round(baseline,6) AS control_per_assigned,
+       round(100.0*(treatment/baseline-1),4) AS lift_pct FROM means;"

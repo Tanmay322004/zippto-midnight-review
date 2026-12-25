@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zippto | Midnight delivery</title><style>/*STYLE*/</style></head>
+<body>
+<header><div class="wrap top"><div class="brand"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M29 31A16 16 0 1 1 16 4a15 15 0 0 0 13 27" fill="#a0f3d0"/><path d="M27 4l1.9 6.1L35 12l-6.1 1.9L27 20l-1.9-6.1L19 12l6.1-1.9Z" fill="#fff"/></svg>zippto</div>
+<nav aria-label="Reports"><button data-page="overview" class="active">Overview</button><button data-page="trial">Fee experiment</button><button data-page="plan">Forecast</button><button data-page="ask">Ask the data</button></nav>
+<a class="pdf" href="Zippto_Report.pdf" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 2h8l4 4v12H4zM12 2v5h4M7 10h6M7 13h6"/></svg>Report PDF</a>
+</div></header>
+<main class="wrap">
+<section id="overview">
+<div class="heading"><div><p class="eyebrow">Operations review</p><h1>Midnight delivery</h1></div><p class="dates">28 Sep – 22 Nov 2026 &nbsp; · &nbsp; IST</p></div>
+<div class="filters">
+<label>City<select id="city"><option value="All">All cities</option></select></label>
+<label>Hour band<select id="band"><option value="Night">Night · 00–04</option><option value="Day">Day · 04–24</option><option value="All">All hours</option></select></label>
+<label>Week<select id="week"><option value="0">All 8 weeks</option></select></label>
+<label>Experiment group<select id="arm"><option value="All">Both groups</option><option value="control">Control</option><option value="free_delivery">Free delivery</option></select></label>
+<button id="reset" class="ghost">Reset filters</button>
+</div>
+<div id="storeChip"></div><div id="kpis" class="metrics" aria-live="polite"></div>
+<div class="grid">
+<article><div class="split"><h2>Weekly trend</h2><select id="metric" aria-label="Trend metric"></select></div>
+<div id="trend"></div><div id="trendNote" class="note"></div></article>
+<article><div class="split"><h2 id="areasTitle"></h2><button id="back" class="link" hidden>All cities</button></div>
+<div id="areas"></div><div class="note" id="explore"></div></article>
+</div>
+<article><div class="split"><h2>Contribution per order</h2><span class="note" id="total"></span></div>
+<div id="bridge"></div><p class="note" id="bridgeNote"></p></article>
+<article><div class="split"><h2 id="detailTitle">City detail</h2><button class="ghost" id="export">Export CSV</button></div>
+<div class="scroll" id="details"></div></article>
+<details><summary>Definitions and cost rules</summary><p>Orders are cleaned deliveries placed in IST. Night runs from midnight up to but excluding 04:00. Week 1 begins Monday 28 September. The day fee is ₹15 for both experiment arms.</p><p>GMV is gross basket value. AOV divides it by orders. Repeat counts buyers with two or more orders in the selected slice, divided by all buyers in that slice. On time means delivered within promised minutes. Refund rate divides linked refunds by original GMV.</p><p>Margin uses the cost sheet. Each night order carries a share of its store’s ₹2,300 shift cost using all orders in that shift. Filtering by group leaves that allocation intact. Arm comparisons here are descriptive. See Fee experiment for effects per assigned user.</p></details>
+</section>
+<section id="trial" hidden><div class="heading"><div><p class="eyebrow">Randomized fee test</p><h1>Did free delivery work?</h1></div><p class="dates">All 42,000 assignments · Night orders</p></div>
+<div id="trialBody"></div></section>
+<section id="plan" hidden><div class="heading"><div><p class="eyebrow">Capacity planning</p><h1>Four weeks ahead</h1></div><p class="dates">As of 22 Nov 2026 · All cities</p></div>
+<div id="planBody"></div></section>
+<section id="ask" hidden><div class="heading"><div><p class="eyebrow">Guided data chat</p><h1>Ask the data</h1></div></div>
+<article><p>Ask about orders, buyers, GMV, AOV, margin, refunds, repeat or on-time delivery. Name a city, week, group or time band. Each question starts with all launch orders. Type Q1 to Q12 for the official answers.</p>
+<div id="examples"></div><div id="thread" aria-live="polite"></div>
+<form id="chat"><input id="question" aria-label="Question" placeholder="Which city has the lowest night margin?" required maxlength="240"><button class="primary">Ask</button></form>
+<p class="note">Rule-based answers from the same aggregates as Overview. Questions stay in this tab.</p></article></section>
+<footer><span>Zippto Night Owl &nbsp; / &nbsp; Dataset v1.1</span><div><a href="Zippto_CFO_Memo.pdf" target="_blank" rel="noopener">CFO memo</a><a href="answers.csv" download>12 answers + SQL</a><a href="queries.sql" download>Query script</a></div></footer>
+</main>
+<script>const DATA=/*DATA*/;</script>
+<script>/*APP*/</script>
+</body></html>
