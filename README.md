@@ -2,7 +2,7 @@
 
 **End the blanket waiver.** Over eight weeks, 29,343 night deliveries lost ₹631,513 after store costs. Free delivery increased order frequency, but did not produce a clear conversion or daytime benefit. Each assigned free-delivery user generated ₹12.48 less contribution before fixed costs.
 
-[Interactive dashboard](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/) · [Decision report](docs/Zippto_Report.pdf) · [CFO memo](docs/Zippto_CFO_Memo.pdf) · [12 answers with SQL](outputs/answers.md) · [Walkthrough](WALKTHROUGH.md)
+**[Open the Streamlit dashboard](https://zippto-midnight-review-cawac6nsvjrbm7abrsuy8n.streamlit.app/)** · [Decision report](docs/Zippto_Report.pdf) · [CFO memo](docs/Zippto_CFO_Memo.pdf) · [12 answers with SQL](outputs/answers.md) · [Walkthrough](WALKTHROUGH.md)
 
 [Notebook folder and Colab links](notebooks/) · [Read the 12 SQL answers](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/notebooks/index.html) · [Read the margin and experiment notebook](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/notebooks/margin.html)
 
@@ -39,16 +39,18 @@ The night repeat rate was 85.72%. Repeat describes customers who already bought.
 | M2 Unit economics | [Calendar and ledger](sql/02_economics.sql), [city × band](outputs/economics.csv), [city × hour](outputs/hour_city.csv), [refund sensitivity](outputs/refund_sensitivity.csv), pp. 3 and 6 |
 | M3 Questions | [Answer table](outputs/answers.md), [CSV with SQL](outputs/answers.csv), [standalone SQL](docs/queries.sql), pp. 9–11 |
 | M4 Experiment | [User panel](sql/04_users.sql), [Python analysis](src/experiment.py), [balance](outputs/balance.csv), [effects](outputs/experiment.csv), [weekly](outputs/weekly.csv), [adjusted](outputs/adjusted.csv), pp. 4–5 |
-| M5 Dashboard | [Streamlit entry point](streamlit_app.py), [static build](docs/index.html), [aggregation](sql/06_dashboard.sql) |
+| M5 Dashboard | [Live app](https://zippto-midnight-review-cawac6nsvjrbm7abrsuy8n.streamlit.app/), [Streamlit source](streamlit_app.py), [aggregation](sql/06_dashboard.sql) |
 | M6 CFO memo | [One page](docs/Zippto_CFO_Memo.pdf) |
 | M7 AI judgment | Report p. 8, [verification](tests/verify.py) and [chat tests](tests/dashboard.cjs) |
 | Bonus | [Daytime overlap](outputs/day_overlap.csv), [forecast](outputs/forecast.csv), [backtesting](outputs/backtest.csv), guided chat under Ask the data |
 
 ## Explore without installing anything
 
-Open the dashboard above or open `docs/index.html` locally. The launch overview defaults to nights. Set city, band, week and assignment together. Click a week, a city and then a store to drill down. Use Export CSV for the visible comparison table. Repeat is recomputed at each selection. The experiment and forecast pages always show their full study populations. The local, rule-based chat supports the dashboard metrics, group comparisons, a week, a city, and Q1 through Q12. No API key is required.
+Open the [live dashboard](https://zippto-midnight-review-cawac6nsvjrbm7abrsuy8n.streamlit.app/) on Streamlit Community Cloud. It starts with night deliveries across all four cities. Filter by city, hour band, week and experiment group. Click a week, a city and then a store to drill down. Use Export CSV for the visible comparison table. Repeat is recomputed at each selection. The experiment and forecast pages always show their full study populations. The local, rule-based chat supports the dashboard metrics, group comparisons, a week, a city, and Q1 through Q12. No API key is required.
 
-## Run Streamlit
+If Streamlit is unavailable, use the [backup dashboard](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/) or open `docs/index.html` locally.
+
+## Run Streamlit locally
 
 Use Python 3.12 in a fresh environment. No raw files are needed to serve the checked-in results.
 
@@ -57,7 +59,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run streamlit_app.py
 ```
 
-The Streamlit app embeds the same compiled dashboard with downloadable copies of the PDFs and queries. The public web link is a static deployment of that interactive view. For a Streamlit Community Cloud URL, use the public repository's `main` branch and `streamlit_app.py` as the entry point.
+The live app uses [streamlit_app.py](streamlit_app.py) on `main`. It displays the dashboard in `docs/index.html` and offers downloads of the report, CFO memo, answer table and SQL queries.
 
 ## Reproduce the analysis
 

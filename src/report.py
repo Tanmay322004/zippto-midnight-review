@@ -14,7 +14,7 @@ M=40
 U=W-2*M
 ink='#162641'; muted='#4D5E74'; violet='#5244C0'; light='#F2F5FA'
 green='#006D56'; red='#AF382D'; white='#FFFFFF'; rule='#DCE3F0'
-url='https://zippto-midnight-review-26.growingcairn512.chatgpt.site/'
+dashboard_url='https://zippto-midnight-review-cawac6nsvjrbm7abrsuy8n.streamlit.app/'
 for name,file in [('R','Inter_400Regular'),('B','Inter_700Bold')]:
     fm.registerFont(TTFont(name,'assets/fonts/'+file+'.ttf'))
 
@@ -238,7 +238,7 @@ def judgment():
     y=para(y,'Holm-adjusted p-values appear separately for the ten outcomes and for the eight weekly tests. The late-versus-early contrast is exploratory. Exposure beyond observed fees, customer interactions, and habits after week 8 are unobserved. Shared stores may make individual-level intervals too narrow.')+15
     y=note(y,'How to reproduce or challenge a result','Run python run_all.py and python tests/verify.py from the project root with the original inputs. The next three pages pair all 12 answers with executable DuckDB queries. The dashboard also provides the answer table as CSV.')
     txt(M,y,'Open interactive dashboard',10.2,'B',violet)
-    c.linkURL(url,(M,H-y-3,M+175,H-y+12),relative=0)
+    c.linkURL(dashboard_url,(M,H-y-3,M+175,H-y+12),relative=0)
     txt(M+222,y,'Reference repository and methodology',10.2,'B',violet)
     c.linkURL('https://github.com/jashruti2019/zippto-night-owl',(M+222,H-y-3,W-M,H-y+12),relative=0)
     check(y);foot('AI disclosure   /   tests/verify.py and tests/dashboard.cjs   /   Sources in README.md')

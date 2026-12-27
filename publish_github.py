@@ -34,6 +34,6 @@ def main():
         'commit','-m','Analyze Zippto midnight delivery and evaluate the fee waiver')
     git('gh','repo','create',repo,'--public','--source=.','--remote=origin','--push',
         '--description','Zippto Night Owl analysis, SQL, decision memo and interactive dashboard',
-        '--homepage','https://zippto-midnight-review-26.growingcairn512.chatgpt.site/')
+        '--homepage','https://zippto-midnight-review-cawac6nsvjrbm7abrsuy8n.streamlit.app/')
     git('gh','repo','view',repo,'--json','url,visibility,createdAt')
 if __name__=='__main__':main()

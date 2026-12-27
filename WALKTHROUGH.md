@@ -2,7 +2,7 @@
 
 ## 0:00–0:40 | State the decision
 
-Open the Overview on Night. Explain that ₹48.71 per delivery remains after paying riders and packaging. Shifts cost another ₹70.23, so the network loses ₹21.52 per order. Four markets have the same scheduled store cost, but very different volumes.
+Open the [Streamlit dashboard](https://zippto-midnight-review-cawac6nsvjrbm7abrsuy8n.streamlit.app/) and start on **Overview** with **Night** selected. Explain that ₹48.71 per delivery remains after paying riders and packaging. Shifts cost another ₹70.23, so the network loses ₹21.52 per order. Four markets have the same scheduled store cost, but very different volumes.
 
 ## 0:40–1:25 | Defend one cleaning decision
 

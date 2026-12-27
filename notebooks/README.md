@@ -1,6 +1,6 @@
 # Zippto Night Owl notebooks
 
-Read the saved results on the website, expand the code behind any result or open an editable copy in Google Colab. Each notebook runs independently.
+Explore the [live Streamlit dashboard](https://zippto-midnight-review-cawac6nsvjrbm7abrsuy8n.streamlit.app/), then use the notebooks below to check the calculations. Read the saved results online or open an editable copy in Google Colab. Each notebook runs independently.
 
 | Notebook | Read online | Run in Colab |
 |---|---|---|

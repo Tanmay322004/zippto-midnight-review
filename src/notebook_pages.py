@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / 'docs/notebooks'
 REPO = 'https://github.com/Tanmay322004/zippto-midnight-review'
 SITE = 'https://zippto-midnight-review-26.growingcairn512.chatgpt.site/'
+DASHBOARD = 'https://zippto-midnight-review-cawac6nsvjrbm7abrsuy8n.streamlit.app/'
 FILES = ['index.html', 'margin.html']
 LABELS = ['12 SQL answers', 'Margin & experiment']
 render = mistune.create_markdown(escape=True)
@@ -52,7 +53,7 @@ def write_page(src, index):
             body.append(cell_html(cell))
             continue
         md = cell.source.replace(SITE+'notebooks/margin.html','margin.html').replace(
-            SITE+'notebooks/','index.html').replace(SITE,'../index.html')
+            SITE+'notebooks/','index.html')
         if i == 0:
             body.append('<section id="start"><div class="label">Analysis notebooks</div>')
         if md.startswith('## '):
@@ -69,7 +70,7 @@ def write_page(src, index):
 <title>{escape(title)} | Zippto</title><style>{css}</style></head>
 <body>
 <header><div class="wrap"><a class="logo" href="../index.html">zippto</a>
-<nav aria-label="Notebook pages">{tabs}</nav><a class="dashboard" href="../index.html">Dashboard</a></div></header>
+<nav aria-label="Notebook pages">{tabs}</nav><a class="dashboard" href="{DASHBOARD}">Dashboard</a></div></header>
 <main class="wrap">
 <aside><div class="label">Contents</div><a href="#start">Overview</a>{''.join(links)}</aside>
 <article>

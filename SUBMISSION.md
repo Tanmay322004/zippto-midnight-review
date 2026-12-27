@@ -1,8 +1,8 @@
 # Submission links and deployment
 
 - [Public GitHub repository](https://github.com/Tanmay322004/zippto-midnight-review)
-- [Live interactive dashboard](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/)
-- [Public report](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/Zippto_Report.pdf)
+- **[Live dashboard on Streamlit Community Cloud](https://zippto-midnight-review-cawac6nsvjrbm7abrsuy8n.streamlit.app/)**
+- [Public report (PDF)](https://raw.githubusercontent.com/Tanmay322004/zippto-midnight-review/main/docs/Zippto_Report.pdf)
 - [One-page memo](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/Zippto_CFO_Memo.pdf)
 - [Answer table with SQL](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/answers.csv)
 - [Combined DuckDB script](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/queries.sql)
@@ -12,4 +12,6 @@
 
 ## Submission checklist
 
-The new public repository was created on 25 December 2026. Confirm that date is after the brief unlock for your entry. The report is in the repository and also has a direct public PDF link above. The live dashboard uses a standalone HTML deployment. For Streamlit Community Cloud, select this repository, branch `main`, Python 3.12 and `streamlit_app.py`.
+Use the Streamlit Community Cloud link above for the dashboard submission. The app runs from `streamlit_app.py` on the `main` branch. The [report in GitHub](docs/Zippto_Report.pdf) is also available as a direct PDF above.
+
+The public repository was created on 25 December 2026. Confirm that date is after the brief unlock for your entry.

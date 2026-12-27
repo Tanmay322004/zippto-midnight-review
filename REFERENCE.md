@@ -9,7 +9,7 @@
 | Recommendation to pause two markets | A full shutdown only improves contribution when enough store cost can be avoided. The control-demand estimates imply a minimum of roughly 56% in Gurugram and 59% in Hyderabad, before exit costs. |
 | Mumbai versus Bengaluru | Bengaluru’s paid forecast stays above zero over the sampling interval. Mumbai’s spans zero. They merit different operating decisions. |
 | Habit formation | Compare early and late differences using paired observations within the same users. A high repeat rate by itself cannot demonstrate an effect of launching service. |
-| Delivery format | The dashboard uses aggregate data only, requires no model key, and can run offline. There is also a Streamlit entry point. |
+| Delivery format | The [Streamlit dashboard](https://zippto-midnight-review-cawac6nsvjrbm7abrsuy8n.streamlit.app/) uses aggregate data and requires no model key. The HTML version also runs offline. |
 
 ## Differences in implementation
 
