@@ -83,7 +83,3 @@ For SQL-only review, run [the combined script](docs/queries.sql) in a single Duc
 - Net GMV equals GMV less linked refunds. AOV is gross GMV per delivery. The cost contract specifies revenue as 0.22 × (GMV − discount) + delivery fee. Subtract the hourly rider cost, ₹7 packaging and ₹2,300 per enabled store-night. No daytime fixed cost was supplied.
 - Count a user as converted with at least one night delivery. Use all assignments for the primary frequency and variable contribution outcomes. Ratio intervals linearize at customer level. The CSV includes raw and Holm-adjusted p-values. The absolute intervals and relative log-ratio intervals are pointwise.
 - Shared fixed costs make allocated margin a descriptive measure. For pricing decisions, compare variable contribution per assigned customer, then charge the entire network budget once in each rollout scenario.
-
-## Reference and attribution
-
-I reviewed the public [reference repository](https://github.com/jashruti2019/zippto-night-owl) for its project structure, published margin benchmark and business recommendation. This project rebuilds the results from the supplied data with original code and reporting. The city strategy quantifies avoidable-cost thresholds, includes an adjusted trial analysis and tests the weekly fade within customers. See [reference review](REFERENCE.md). Inter fonts are distributed with their [SIL Open Font License](assets/fonts/OFL.txt).
