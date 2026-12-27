@@ -2,7 +2,7 @@
 
 **End the blanket waiver.** Over eight weeks, 29,343 night deliveries lost ₹631,513 after store costs. Free delivery increased order frequency, but did not produce a clear conversion or daytime benefit. Each assigned free-delivery user generated ₹12.48 less contribution before fixed costs.
 
-**[Open the Streamlit dashboard](https://zippto-midnight-review-cawac6nsvjrbm7abrsuy8n.streamlit.app/)** · [Decision report](docs/Zippto_Report.pdf) · [CFO memo](docs/Zippto_CFO_Memo.pdf) · [12 answers with SQL](outputs/answers.md) · [Walkthrough](WALKTHROUGH.md)
+**[Open the Streamlit dashboard](https://zippto-midnight-review-cawac6nsvjrbm7abrsuy8n.streamlit.app/)** · [Decision report](docs/Zippto_Report.pdf) · [CFO memo](docs/Zippto_CFO_Memo.pdf) · [12 answers with SQL](outputs/answers.md)
 
 [Notebook folder and Colab links](notebooks/) · [Read the 12 SQL answers](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/notebooks/index.html) · [Read the margin and experiment notebook](https://zippto-midnight-review-26.growingcairn512.chatgpt.site/notebooks/margin.html)
 
